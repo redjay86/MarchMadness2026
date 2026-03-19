@@ -1,0 +1,65 @@
+team_name,seed,region,initial_matchup
+Duke,1,East,E1
+Siena,16,East,E1
+Ohio State,8,East,E2
+Texas Christian,9,East,E2
+St. John's (NY),5,East,E3
+Northern Iowa,12,East,E3
+Kansas,4,East,E4
+California Baptist,13,East,E4
+Louisville,6,East,E5
+South Florida,11,East,E5
+Michigan State,3,East,E6
+North Dakota State,14,East,E6
+UCLA,7,East,E7
+UCF,10,East,E7
+Connecticut,2,East,E8
+Furman,15,East,E8
+Florida,1,South,S1
+Prairie View A&M,16,South,S1
+Clemson,8,South,S2
+Iowa,9,South,S2
+Vanderbilt,5,South,S3
+McNeese,12,South,S3
+Nebraska,4,South,S4
+Troy,13,South,S4
+North Carolina,6,South,S5
+Virginia Commonwealth,11,South,S5
+Illinois,3,South,S6
+Penn State,14,South,S6
+Saint Mary's,7,South,S7
+Texas A&M,10,South,S7
+Houston,2,South,S8
+Idaho,15,South,S8
+Arizona,1,West,W1
+Long Island University,16,West,W1
+Villanova,8,West,W2
+Utah State,9,West,W2
+Wisconsin,5,West,W3
+High Point,12,West,W3
+Arkansas,4,West,W4
+Hawaii,13,West,W4
+Brigham Young,6,West,W5
+Texas,11,West,W5
+Gonzaga,3,West,W6
+Kennesaw State,14,West,W6
+Miami (FL),7,West,W7
+Missouri,10,West,W7
+Purdue,2,West,W8
+Queens (NC),15,West,W8
+Michigan,1,Midwest,M1
+Howard,16,Midwest,M1
+Georgia,8,Midwest,M2
+Saint Louis,9,Midwest,M2
+Texas Tech,5,Midwest,M3
+Akron,12,Midwest,M3
+Alabama,4,Midwest,M4
+Hofstra,13,Midwest,M4
+Tennessee,6,Midwest,M5
+Miami (OH),11,Midwest,M5
+Virginia,3,Midwest,M6
+Wright State,14,Midwest,M6
+Kentucky,7,Midwest,M7
+Santa Clara,10,Midwest,M7
+Iowa State,2,Midwest,M8
+Tennessee State,15,Midwest,M8
